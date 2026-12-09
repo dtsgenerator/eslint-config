@@ -1,6 +1,6 @@
 {
   "name": "@dtsgenerator/eslint-config",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Shared ESLint flat config for dtsgenerator packages.",
   "main": "index.js",
   "engines": {
